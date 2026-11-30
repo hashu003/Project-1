@@ -12,7 +12,7 @@ Conway's Game of Life running on the built-in 12x8 LED matrix of the Arduino UNO
 - `Arduino_LED_Matrix.h`
 
 ## Photos
-![LED matrix running Game of Life](matrix_glider.jpg)
+https://github.com/hashu003/Project-1/blob/5ef4dd12ac6ff7be6753306ebcfc90ce00b1d3e2/video_20261130_201302.mp4
 
 ## How to run
 1. Open `game_of_life_matrix.ino` in the Arduino IDE.
